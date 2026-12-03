@@ -138,9 +138,9 @@ export const mockData = {
         {
           "id": "site-1777429867042",
           "name": "Obsidian",
-          "url": "http://obsidian-kbsite-88c401.pages.skyrisai.com",
+          "url": "https://wiki.skyrisai.com/",
           "description": "obsidian知识库",
-          "icon": "https://obsidian.md/images/obsidian-logo-gradient.svg"
+          "icon": "https://wiki.skyrisai.com/"
         }
       ]
     },
